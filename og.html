@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="la"><head><meta charset="utf-8"><title>EarthBound Latin — card</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  html,body{margin:0;padding:0;background:#1B0A2B;overflow:hidden}
+  .stage{position:relative;width:1200px;height:630px;display:grid;place-items:center;
+    background:
+      radial-gradient(600px 340px at 16% 6%, rgba(255,113,198,.30), transparent 62%),
+      radial-gradient(640px 360px at 94% 96%, rgba(79,224,200,.20), transparent 64%),
+      #1B0A2B;
+    overflow:hidden}
+  .halo{position:absolute;left:50%;top:50%;width:1040px;height:340px;transform:translate(-50%,-50%);
+    background:radial-gradient(closest-side, rgba(255,224,122,.58), rgba(255,179,71,.22) 46%, transparent 76%);
+    filter:blur(26px)}
+  .lockup{position:relative;margin:0;display:flex;flex-direction:column;align-items:center;gap:28px}
+  .wordmark{font-size:126px}
+  .latin{font-size:44px}
+  .sub{position:absolute;bottom:30px;left:0;right:0;text-align:center;margin:0}
+</style></head>
+<body><div class="stage"><div class="halo"></div>
+<h1 class="lockup">
+        <span class="wordmark" role="img" aria-label="EARTHBOUND">
+          <span class="l" data-ch="E" style="--c:#FFE07A;--r:-4deg;--y:.02em">E</span>
+          <span class="l" data-ch="A" style="--c:#FFB347;--r:2.5deg;--y:-.02em">A</span>
+          <span class="l" data-ch="R" style="--c:#FF8E5E;--r:-2deg;--y:.01em">R</span>
+          <span class="l" data-ch="T" style="--c:#FF6F91;--r:3.5deg;--y:-.01em">T</span>
+          <span class="l" data-ch="H" style="--c:#FF71C6;--r:-3deg;--y:.02em">H</span>
+          <span class="l l--b" data-ch="B" style="--c:#C08CFF;--r:-3deg"><span class="b-fill">B</span></span>
+          <span class="l" data-ch="O" style="--c:#C08CFF;--r:2.5deg;--y:.01em">O</span>
+          <span class="l" data-ch="U" style="--c:#8B9DFF;--r:-3.5deg;--y:-.01em">U</span>
+          <span class="l" data-ch="N" style="--c:#5FC8FF;--r:2deg;--y:.02em">N</span>
+          <span class="l" data-ch="D" style="--c:#4FE0C8;--r:-1.5deg">D</span>
+        </span>
+
+        <span class="latin" role="img" aria-label="LATIN">
+          <span class="l l--s" data-ch="L" style="--r:-2deg">L</span>
+          <span class="l l--s" data-ch="A" style="--r:1.5deg">A</span>
+          <span class="l l--s" data-ch="T" style="--r:-1deg">T</span>
+          <span class="l l--s" data-ch="I" style="--r:2deg">I</span>
+          <span class="l l--s" data-ch="N" style="--r:-2.5deg">N</span>
+        </span>
+      </h1>
+<p class="sub">Latin mod by <strong>Occiderunt</strong></p>
+</div></body></html>
