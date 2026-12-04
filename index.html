@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EarthBound Latin</title>
+<meta name="description" content="A complete Latin fan translation of EarthBound.">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px 80px;
+    background: #180038;
+    color: #f3ecff;
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 620px; margin: 0 auto; }
+  img.logo {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+    margin: 0 auto;
+  }
+  h1, h2 { line-height: 1.2; }
+  h1 { font-size: 26px; text-align: center; margin: 24px 0 8px; }
+  h2 { font-size: 18px; margin: 40px 0 8px; text-transform: uppercase; letter-spacing: .08em; }
+  p.lede { text-align: center; color: #b9a8d6; margin: 0 auto 32px; max-width: 46ch; }
+  a { color: #ffd76a; }
+  .downloads { display: grid; gap: 12px; margin: 16px 0 8px; }
+  a.btn {
+    display: block;
+    padding: 14px 18px;
+    border: 2px solid #ffd76a;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #ffd76a;
+    font-weight: 600;
+  }
+  a.btn span { display: block; font-weight: 400; font-size: 13px; color: #b9a8d6; }
+  a.btn:hover { background: #ffd76a; color: #180038; }
+  a.btn:hover span { color: #3b2064; }
+  ol, ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    word-break: break-all;
+    color: #b9a8d6;
+  }
+  hr { border: 0; border-top: 1px solid #3b2064; margin: 40px 0; }
+  footer { margin-top: 48px; font-size: 13px; color: #8d7bb0; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+
+  <img class="logo" src="assets/earthbound-logo.png" alt="EarthBound Latin, a mod by Occiderunt" width="246" height="160">
+
+  <h1>EarthBound, in Latin</h1>
+  <p class="lede">
+    A complete Latin translation of EarthBound for the SNES. Every dialogue box, menu,
+    item, enemy and battle message. 64 script files, about 7,700 lines, no macrons.
+  </p>
+
+  <h2 id="download">Download</h2>
+  <div class="downloads">
+    <a class="btn" href="downloads/EarthBound-Latin-v1.0.ebp">
+      EarthBound-Latin-v1.0.ebp
+      <span>2.65 MB · for EBPatcher, doubles as a self-patching ROM</span>
+    </a>
+    <a class="btn" href="downloads/EarthBound-Latin-v1.0.ips">
+      EarthBound-Latin-v1.0.ips
+      <span>2.65 MB · standard IPS, works with any patcher</span>
+    </a>
+  </div>
+
+  <h2 id="install">How to install</h2>
+  <ol>
+    <li>Get a clean, headerless <strong>EarthBound (USA)</strong> ROM, 3 MB.</li>
+    <li>Apply the patch with an IPS tool (Lunar IPS, Floating IPS, or MultiPatch).</li>
+    <li>The output is a 4 MB ROM. Load it in Snes9x or Mesen and play.</li>
+  </ol>
+  <p>
+    Base ROM: <code>a8fe2226728002786d68c27ddddf0b90a894db52e4dfe268fdf72a68cae5f02e</code>
+  </p>
+
+  <h2 id="checksums">Checksums</h2>
+  <ul>
+    <li>IPS: <code>ec75efe16eff62cfd489419bc859dc4ea243ae4239036996e15ba225902ef488</code></li>
+    <li>EBP: <code>4d0eeca73b689a9a4099889200ebe6b9dab009706727e4b1aa189e856951142f</code></li>
+    <li>Patched ROM: <code>eba827ba7bc511bed4ee1d79ee50d90c09b32e61ef90a06a1881c8fabc8ed188</code></li>
+  </ul>
+
+  <h2 id="notes">Notes</h2>
+  <ul>
+    <li>The patch only works on the unexpanded 3 MB ROM. Apply it first, then play the 4 MB result.</li>
+    <li>Proper names stay as they are: Mach Pizza, Escargo Express, the Runaway Five.</li>
+    <li>Some very long lines were shortened to fit the original text boxes.</li>
+  </ul>
+
+  <hr>
+
+  <footer>
+    Fan translation by Occiderunt. EarthBound is a trademark of Nintendo / Shigesato Itoi.
+    No ROM is distributed here. Please own the game.
+  </footer>
+
+</main>
+</body>
+</html>
