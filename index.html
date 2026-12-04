@@ -67,23 +67,29 @@
 
   <h2 id="download">Download</h2>
   <div class="downloads">
-    <a class="btn" href="https://raw.githubusercontent.com/occiderunt/earthbound-latin/main/downloads/EarthBound-Latin-v1.0.ebp">
+    <a class="btn" href="https://raw.githubusercontent.com/occiderunt/earthbound-latin/main/EarthBound-Latin-v1.0.ebp">
       EarthBound-Latin-v1.0.ebp
       <span>2.65 MB · for EBPatcher and CoilSnake</span>
     </a>
-    <a class="btn" href="https://raw.githubusercontent.com/occiderunt/earthbound-latin/main/downloads/EarthBound-Latin-v1.0.ips">
+    <a class="btn" href="https://raw.githubusercontent.com/occiderunt/earthbound-latin/main/EarthBound-Latin-v1.0.ips">
       EarthBound-Latin-v1.0.ips
       <span>2.65 MB · standard IPS, works with any patcher</span>
     </a>
   </div>
 
 <script>
-  window.addEventListener('load', function() {
-    RomPatcherWeb.initialize({
-      file: 'EarthBound-Latin-v1.0.ips' 
-    });
-  });
+window.addEventListener('load', function() {
+  RomPatcherWeb.initialize(
+    {}, // 1st argument: global settings (can be empty)
+    {   // 2nd argument: embedded patch info
+      file: 'EarthBound-Latin-v1.0.ips',
+      name: 'EarthBound Latin (v1.0)',
+      outputName: 'EarthBound (Latin)'
+    }
+  );
+});
 </script>
+
  
 <div id="rom-patcher-container">
 		<div class="rom-patcher-row margin-bottom" id="rom-patcher-row-file-rom">
